@@ -16,11 +16,11 @@ SyncMeta is a web-based near real-time collaborative modeling framework. It allo
 
 ###Build widgets
 1. Change *baseUrl* in *Gruntfile.js* to the deployment url
-2. Run ```grunt build``` to build the widgets.
+2. Run ```grunt build``` to build the widgets
 
-###Deploy via SFTP (e.g. your user folder on dbis.rwth-aachen.de)
+###Deploy via SFTP (e.g. to your user folder at dbis.rwth-aachen.de)
 1. Move *.dbis.secret.json.sample* to *.dbis.secret.json* and fill in your credentials
-2. Run ```grunt deploy``` to build and deploy the widgets.
+2. Run ```grunt deploy``` to build and deploy the widgets
 
 ###Generate JSDoc
-1. Run ```grunt jsdoc``` to generate the docs.
+1. Run ```grunt jsdoc``` to generate the docs
