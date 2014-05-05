@@ -24,3 +24,5 @@ SyncMeta is a web-based near real-time collaborative modeling framework. It allo
 
 ###Generate JSDoc
 1. Run ```grunt jsdoc``` to generate the docs
+
+[1]: http://nodejs.org/
