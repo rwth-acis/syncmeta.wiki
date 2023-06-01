@@ -13,7 +13,7 @@
 If you want to use all main widgets in one pre-defined container, you can use the [Widget Container](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/widget.container.ts). 
 
 Screenshot: 
-[img](assets/images/widget_container.jpg)
+[[assets/images/widget_container.jpg| Widget Container]]
 
 ## Inter-Widget Communication(IWC)
 
