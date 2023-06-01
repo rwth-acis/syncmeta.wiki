@@ -10,6 +10,11 @@
 * [Export widget](https://rwth-acis.github.io/syncmeta/syncmeta6/export.xml) Export the design to JSON.
 * [IMSLD Export widget](https://rwth-acis.github.io/syncmeta/syncmeta6/imsld_export.xml) Export the design as ZIP (in the IMSLD format) or link the design to [ILDE](http://ilde.upf.edu/)
 
+If you want to use all main widgets in one pre-defined container, you can use the [Widget Container](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/widget.container.ts). 
+
+Screenshot: 
+[[assets/images/widget_container.jpg]]
+
 ## Inter-Widget Communication(IWC)
 
 For the __local__ communication between the various widgets of the SyncMeta the [new IWC library](https://github.com/rwth-acis/syncmeta/blob/main/src/es6/lib/IWCWrapper.js) from the chair is used.
