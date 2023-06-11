@@ -9,7 +9,9 @@ This is the main widget of the SyncMeta framework. It is used to create and edit
 ## [Palette widget](https://rwth-acis.github.io/syncmeta/syncmeta6/palette.xml)
 
 Palette of elements that can be put on the canvas widget
- [Activity widget](https://rwth-acis.github.io/syncmeta/syncmeta6/activity.xml) Widget that gives awareness of activities of other users
+ 
+## [Activity widget](https://rwth-acis.github.io/syncmeta/syncmeta6/activity.xml) 
+Widget that gives awareness of activities of other users
 
 ## [Attribute widget](https://rwth-acis.github.io/syncmeta/syncmeta6/attribute.xml)
 
