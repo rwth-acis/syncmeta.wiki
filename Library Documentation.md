@@ -1,6 +1,7 @@
 
-# Widgets
+The syncmeta application consists of several widgets. Each of them has a specific purpose. The widgets are listed below
 
+# Partial widgets
 ## [Canvas widget](https://rwth-acis.github.io/syncmeta/syncmeta6/widget.xml)
 
 This is the main widget of the SyncMeta framework. It is used to create and edit models as well as metamodels.
@@ -30,13 +31,13 @@ Export the design to JSON.
 
 Export the design as ZIP (in the IMSLD format) or link the design to [ILDE](http://ilde.upf.edu/)
 
-## [Widget Container](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/widget.container.ts)
+# [Widget Container](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/widget.container.ts)
 
 One container to host them all. Contains the canvas widget, attribute widget, the palette widget, the activity widget and the debug widget.
 
 Screenshot of the widget container: [[assets/images/widget-container.jpg| Widget Container]]
 
-## Inter-Widget Communication(IWC)
+# Inter-Widget Communication(IWC)
 
 For the __local__ communication between the various widgets of the SyncMeta the [new IWC library](https://github.com/rwth-acis/syncmeta/blob/main/src/es6/lib/IWCWrapper.js) from the chair is used.
 
@@ -49,7 +50,7 @@ The `IWCWrapper` class has the following functions:
 - `registerOnDataReceivedCallback` - registers a callback function that is called when a message is received.  The callback function takes the ``operation`` as a parameter.
 - `unregisterOnDataReceivedCallback` - unregisters the callback function that is called when a message is received.
 
-## Creating a new widget
+# Creating a new widget
 
 There are several steps to create a new widget:
 
@@ -136,9 +137,3 @@ There are several steps to create a new widget:
         } 
 
 Now we can use our widget in our application
-
-## Dependencies
-
-- [Yjs, Y-Websocket and Y-quill](https://docs.yjs.dev/) framework to provide the collaborative capabilities.
-- [Quill](https://quilljs.com/) library to provide the rich text editor.
-- [jsplumb](https://docs.jsplumbtoolkit.com/community/6.x/) library to provide the visual modeling capabilities.
