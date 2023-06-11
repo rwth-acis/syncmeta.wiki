@@ -11,6 +11,8 @@ SyncMeta is a web-based near real-time collaborative modeling framework. It allo
 
 ### Demo Videos
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/cG_lU5bPifs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 * [Social Bot Framework](https://youtu.be/cG_lU5bPifs) Social Bot Framework using SyncMeta to model the behavior of social bots.
 * [SyncMeta vs. SyncLD](https://youtu.be/owLa2jO3NJg) SyncMeta vs. Domain-dependent IMS LD Collaborative Authoring Tool, using OT.
 * [SyncMeta](https://youtu.be/La8vw8OAauE) SyncMeta using Operational Transformation.
