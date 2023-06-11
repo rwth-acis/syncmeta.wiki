@@ -9,7 +9,7 @@ SyncMeta is a web-based near real-time collaborative modeling framework. It allo
 - [jsplumb](https://docs.jsplumbtoolkit.com/community/6.x/) library to provide the visual modeling capabilities.
 
 
-### Demo Videos
+## Demo Videos
 
 * [Social Bot Framework](https://youtu.be/cG_lU5bPifs) Social Bot Framework using SyncMeta to model the behavior of social bots.
 * [SyncMeta vs. SyncLD](https://youtu.be/owLa2jO3NJg) SyncMeta vs. Domain-dependent IMS LD Collaborative Authoring Tool, using OT.
