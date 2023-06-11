@@ -1,6 +1,6 @@
 # SyncMeta Framework
 
-SyncMeta is a web-based near real-time collaborative modeling framework. It allows the generation of near real-time collaborative modeling editors for arbitrary graph-based modeling languages. Please watch the following video to get familiar with the basic idea and functionality of the components of the framework.
+SyncMeta is a web-based near real-time collaborative modeling framework. It allows the generation of near real-time collaborative modeling editors for arbitrary graph-based modeling languages. 
 
 ## Built with
 
