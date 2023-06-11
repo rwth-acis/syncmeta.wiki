@@ -3,35 +3,35 @@ The syncmeta application consists of several widgets. Each of them has a specifi
 
 # Partial widgets
 
-## [Canvas widget](https://rwth-acis.github.io/syncmeta/syncmeta6/widget.xml)
+## [Canvas widget](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/partials/main.widget.ts)
 
 This is the main widget of the SyncMeta framework. It is used to create and edit models as well as metamodels.
 
-## [Palette widget](https://rwth-acis.github.io/syncmeta/syncmeta6/palette.xml)
+## [Palette widget](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/partials/palette.widget.ts)
 
 Palette of elements that can be put on the canvas widget
 
-## [Activity widget](https://rwth-acis.github.io/syncmeta/syncmeta6/activity.xml)
+## [Activity widget](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/partials/activity.widget.ts)
 
 Widget that gives awareness of activities of other users
 
-## [Attribute widget](https://rwth-acis.github.io/syncmeta/syncmeta6/attribute.xml)
+## [Attribute widget](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/partials/attribute.widget.ts)
 
 Edit model attributes
 
-## [Import/Export widget](https://rwth-acis.github.io/syncmeta/syncmeta6/debug.xml)
+## [Import/Export widget](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/partials/debug.widget.ts)
 
 Import/Export/Delete (meta-)models and guidance models. Download activity list as JSON
 
-## [Viewcontrol widget](https://rwth-acis.github.io/syncmeta/syncmeta6/viewcontrol.xml)
+## [Viewcontrol widget](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/partials/viewcontrol.widget.ts)
 
 Import/Export/Delete viewpoint and views.
 
-## [Export widget](https://rwth-acis.github.io/syncmeta/syncmeta6/export.xml)
+## [Export widget](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/partials/json.export.widget.ts)
 
 Export the design to JSON.
 
-## [IMSLD Export widget](https://rwth-acis.github.io/syncmeta/syncmeta6/imsld_export.xml)
+## [IMSLD Export widget](https://github.com/rwth-acis/syncmeta/blob/main/src/widgets/partials/imsld.export.widget.ts)
 
 Export the design as ZIP (in the IMSLD format) or link the design to [ILDE](http://ilde.upf.edu/)
 
