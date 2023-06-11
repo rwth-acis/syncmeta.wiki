@@ -44,7 +44,7 @@ Screenshot of the widget container: [[assets/images/widget-container.jpg| Widget
 For the __local__ communication between the various widgets of the SyncMeta the [new IWC library](https://github.com/rwth-acis/syncmeta/blob/main/src/es6/lib/IWCWrapper.js) from the chair is used.
 
 To initialize the IWC library, you have to call the static `getInstance` function of the `IWCWrapper` class. The `getInstance` function takes the widget name as a parameter. The widget name has to be the same as the name of the widget in the [config file](https://github.com/rwth-acis/syncmeta/blob/9dbacc0d6e41330745403dab0601ed9131ec8336/src/es6/config.js). The `getInstance` function returns an instance of the `IWCWrapper` class.
-Syncmeta widget names have to follow the naming convention: `<name>-widgetname`. So the widget name for the canvas widget is `canvas-widget`. This is necessary since the IWC library uses the widget name to determine the widget that should receive the message.
+Syncmeta widget names have to follow the naming convention: `<name>-widget`. So the widget name for the canvas widget is `canvas-widget`. This is necessary since the IWC library uses the widget name to determine the widget that should receive the message.
 The `IWCWrapper` class has the following functions:
 
 - `sendLocalOTOperation` - sends an [OT operation](https://github.com/rwth-acis/syncmeta/blob/9dbacc0d6e41330745403dab0601ed9131ec8336/src/es6/operations/ot/OTOperation.js) to the other widgets
