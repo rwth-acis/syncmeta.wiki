@@ -2,6 +2,7 @@
 The syncmeta application consists of several widgets. Each of them has a specific purpose. The widgets are listed below
 
 # Partial widgets
+
 ## [Canvas widget](https://rwth-acis.github.io/syncmeta/syncmeta6/widget.xml)
 
 This is the main widget of the SyncMeta framework. It is used to create and edit models as well as metamodels.
@@ -9,8 +10,9 @@ This is the main widget of the SyncMeta framework. It is used to create and edit
 ## [Palette widget](https://rwth-acis.github.io/syncmeta/syncmeta6/palette.xml)
 
 Palette of elements that can be put on the canvas widget
- 
-## [Activity widget](https://rwth-acis.github.io/syncmeta/syncmeta6/activity.xml) 
+
+## [Activity widget](https://rwth-acis.github.io/syncmeta/syncmeta6/activity.xml)
+
 Widget that gives awareness of activities of other users
 
 ## [Attribute widget](https://rwth-acis.github.io/syncmeta/syncmeta6/attribute.xml)
@@ -71,11 +73,14 @@ There are several steps to create a new widget:
 - Create a new file in the [/src/widgets/partials](https://github.com/rwth-acis/syncmeta/blob/f0fd1b9a1df8bbf966f73fb3d60cf296a7801068/src/widgets/partials) folder. You should name it `<widget-name>.widget.ts`, replace `<widget-name>` with the name you chose in the first step. This file will contain the code of your widget.
 - Define your widget. You can use the `customElement` decorator to register it in the registry. Use the [getWidgetTagName](https://github.com/rwth-acis/syncmeta/blob/9dbacc0d6e41330745403dab0601ed9131ec8336/src/es6/config.js#L145) to get the html tag name of the widget. Here is an example of the `SAMPLE` widget:
 
-            @customElement(getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE))
-            export class SampleWidget extends SyncMetaWidget(
-                LitElement,
-                getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE)
-            ) {... } 
+    ```js 
+    @customElement(getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE))
+    export class SampleWidget extends SyncMetaWidget(
+        LitElement,
+        getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE)
+    ) {... } 
+    ```
+
 - Now it is time to configure YJS. In order to use yjs, we have to pass four properties onto our widget. Those are:
 
   1. `yjsHost` is the host of the y-websocket server.
@@ -85,57 +90,61 @@ There are several steps to create a new widget:
   
   Here is our SAMPLE widget with the yjs configuration:
 
-            @customElement(getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE))
-            export class SampleWidget extends SyncMetaWidget(
-                LitElement,
-                getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE)
-            ) {
-                @property({ type: String }) yjsHost = "localhost";
-                @property({ type: Number }) yjsPort = 1234;
-                @property({ type: String }) yjsProtocol = "ws";
-                @property({ type: String }) yjsSpaceTitle = window.spaceTitle;
+    ```js
+    @customElement(getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE))
+    export class SampleWidget extends SyncMetaWidget(
+        LitElement,
+        getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE)
+    ) {
+        @property({ type: String }) yjsHost = "localhost";
+        @property({ type: Number }) yjsPort = 1234;
+        @property({ type: String }) yjsProtocol = "ws";
+        @property({ type: String }) yjsSpaceTitle = window.spaceTitle;
 
-                firstUpdated() {
-                    super.firstUpdated();
-                    this.yjsInstance = getInstance({
-                        host: this.yjsHost,
-                        port: this.yjsPort,
-                        protocol: this.yjsProtocol,
-                        spaceTitle: this.yjsSpaceTitle,
-                        });
-                    const yDoc = await this.yjsInstance.connect()
-                }
-            } 
+        firstUpdated() {
+            super.firstUpdated();
+            this.yjsInstance = getInstance({
+                host: this.yjsHost,
+                port: this.yjsPort,
+                protocol: this.yjsProtocol,
+                spaceTitle: this.yjsSpaceTitle,
+                });
+            const yDoc = await this.yjsInstance.connect()
+        }
+    } 
+    ```
 
   For local development, you can let the defaults as they are. For production, you have to change them to match your y-websocket server. The `firstUpdated` function is called when the widget is first updated. This is the place where we initialize yjs. Note that [getInstance](https://github.com/rwth-acis/syncmeta/blob/55f639f328725a847daef0205a422b1a151954c4/src/es6/lib/yjs-sync.js) function is not to be confused with the one from ``IWCW``
 - Now we can register the widget for the `IWCW` library. We do this by calling the `getInstance` function of the `IWCW` library. Here is the example for our SAMPLE widget
 
-        @customElement(getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE))
-        export class SampleWidget extends SyncMetaWidget(
-            LitElement,
-            getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE)
-        ) {
-            @property({ type: String }) yjsHost = "localhost";
-            @property({ type: Number }) yjsPort = 1234;
-            @property({ type: String }) yjsProtocol = "ws";
-            @property({ type: String }) yjsSpaceTitle = window.spaceTitle;
+    ```js
+    @customElement(getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE))
+    export class SampleWidget extends SyncMetaWidget(
+        LitElement,
+        getWidgetTagName(CONFIG.WIDGET.NAME.SAMPLE)
+    ) {
+        @property({ type: String }) yjsHost = "localhost";
+        @property({ type: Number }) yjsPort = 1234;
+        @property({ type: String }) yjsProtocol = "ws";
+        @property({ type: String }) yjsSpaceTitle = window.spaceTitle;
 
-            iwcw: IWCW;
+        iwcw: IWCW;
 
-            firstUpdated() {
-                super.firstUpdated();
-                this.yjsInstance = getInstance({
-                    host: this.yjsHost,
-                    port: this.yjsPort,
-                    protocol: this.yjsProtocol,
-                    spaceTitle: this.yjsSpaceTitle,
-                });
-                const yDoc = await this.yjsInstance.connect()
-                this.iwcw = IWCW.getInstance(CONFIG.WIDGET.NAME.SAMPLE);
-            }
-            render() {
-                return html`<div>Sample Widget</div>`;
-            }
-        } 
+        firstUpdated() {
+            super.firstUpdated();
+            this.yjsInstance = getInstance({
+                host: this.yjsHost,
+                port: this.yjsPort,
+                protocol: this.yjsProtocol,
+                spaceTitle: this.yjsSpaceTitle,
+            });
+            const yDoc = await this.yjsInstance.connect()
+            this.iwcw = IWCW.getInstance(CONFIG.WIDGET.NAME.SAMPLE);
+        }
+        render() {
+            return html`<div>Sample Widget</div>`;
+        }
+    } 
+    ```
 
 Now we can use our widget in our application
